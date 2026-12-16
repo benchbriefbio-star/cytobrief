@@ -20,11 +20,11 @@ jobs:
         with:
           node-version: '20'
       - env:
-          SITE_URL: 'https://thebenchbrief.pages.dev'
+          SITE_URL: 'https://cytobrief.pages.dev'
         run: python3 build.py
       - run: npx --yes tailwindcss@3.4.17 -c tailwind.config.js -i src/input.css -o dist/assets/styles.css --minify
       - env:
-          SITE_URL: 'https://thebenchbrief.pages.dev'
+          SITE_URL: 'https://cytobrief.pages.dev'
         run: python3 build.py --use-static-css
       - run: |
           git config user.name "BenchBrief Bot"
