@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thebenchbrief.pages.dev/sitemap.xml
+Sitemap: https://cytobrief.pages.dev/sitemap.xml
