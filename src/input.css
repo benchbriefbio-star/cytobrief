@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.font-editorial {
+  font-family: 'Newsreader', Georgia, serif;
+  letter-spacing: -0.022em;
+  font-optical-sizing: auto;
+}
+html:not(.dark) body { background-color: #f7f4ee; color: #171614; }
+html.dark body { background-color: #111110; color: #f5f2eb; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+article.bb-card { content-visibility: auto; contain-intrinsic-size: 560px; }
