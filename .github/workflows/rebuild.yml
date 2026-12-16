@@ -1,0 +1,34 @@
+name: Rebuild BenchBrief from Google Sheet
+
+on:
+  schedule:
+    - cron: '30 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - env:
+          SITE_URL: 'https://benchbrief.pages.dev'
+        run: python3 build.py
+      - run: npx --yes tailwindcss@3.4.17 -c tailwind.config.js -i src/input.css -o dist/assets/styles.css --minify
+      - env:
+          SITE_URL: 'https://benchbrief.pages.dev'
+        run: python3 build.py --use-static-css
+      - run: |
+          git config user.name "BenchBrief Bot"
+          git config user.email "actions@github.com"
+          git add dist data/cms_backup.csv
+          git diff --staged --quiet || git commit -m "Auto-update BenchBrief from CMS"
+          git push
