@@ -1,4 +1,4 @@
-name: Rebuild BenchBrief from Google Sheet
+name: Rebuild CytoBrief from Google Sheet
 
 on:
   schedule:
@@ -21,14 +21,14 @@ jobs:
           node-version: '20'
       - env:
           SITE_URL: 'https://cytobrief.pages.dev'
-        run: python3 build.py
+        run: python3 [invalid URL]
       - run: npx --yes tailwindcss@3.4.17 -c tailwind.config.js -i src/input.css -o dist/assets/styles.css --minify
       - env:
           SITE_URL: 'https://cytobrief.pages.dev'
-        run: python3 build.py --use-static-css
+        run: python3 [invalid URL] --use-static-css
       - run: |
-          git config user.name "BenchBrief Bot"
-          git config user.email "actions@github.com"
+          git config [invalid URL] "CytoBrief Bot"
+          git config [invalid URL] "actions@github.com"
           git add dist data/cms_backup.csv
-          git diff --staged --quiet || git commit -m "Auto-update BenchBrief from CMS"
+          git diff --staged --quiet || git commit -m "Auto-update CytoBrief from CMS"
           git push
