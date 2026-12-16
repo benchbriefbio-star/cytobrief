@@ -13,7 +13,7 @@ CSV_PATH = os.path.join(ROOT_DIR, "data", "cms_backup.csv")
 ASSETS_SRC = os.path.join(ROOT_DIR, "assets")
 OUT_SITE = os.path.join(ROOT_DIR, "dist")
 
-SITE_URL = os.environ.get("SITE_URL", "https://benchbrief.pages.dev").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://cytobrief.pages.dev").rstrip("/")
 SHEET_ID = "1N7oCNrOeLT3sZCynZdF5iphJZlX-scyZATy-rfjR1-k"
 SHEET_CSV_URL = f"https://docs.google.com/spreadsheets/d/{SHEET_ID}/export?format=csv&gid=0"
 GA4_ID = "G-MB1TL2D2YQ"
@@ -45,14 +45,14 @@ def fetch_live_csv():
     if os.environ.get("SKIP_FETCH") == "1":
         return
     try:
-        req = urllib.request.Request(SHEET_CSV_URL, headers={"User-Agent": "BenchBriefBuilder/1.0"})
+        req = urllib.request.Request(SHEET_CSV_URL, headers={"User-Agent": "CytoBriefBuilder/1.0"})
         with urllib.request.urlopen(req, timeout=20) as resp:
             data = resp.read()
         if b"title" in data[:300].lower():
             os.makedirs(os.path.dirname(CSV_PATH), exist_ok=True)
             with open(CSV_PATH, "wb") as f:
                 f.write(data)
-            print("Fetched live BenchBrief CMS CSV from Google Sheets.")
+            print("Fetched live CytoBrief CMS CSV from Google Sheets.")
     except Exception as e:
         print(f"Live sheet fetch skipped ({e}); using local data/cms_backup.csv.")
 
@@ -385,7 +385,7 @@ def render_paper_page(paper: dict, all_papers: list) -> str:
         "author": {"@type": "Person", "name": "Shivam Saini"},
         "publisher": {
             "@type": "Organization",
-            "name": "BenchBrief",
+            "name": "CytoBrief",
             "url": SITE_URL,
         },
         "mainEntityOfPage": canonical,
@@ -399,7 +399,7 @@ def render_paper_page(paper: dict, all_papers: list) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{esc(paper['title'])} — BenchBrief</title>
+  <title>{esc(paper['title'])} — CytoBrief</title>
   <meta name="google-site-verification" content="{GSC_TOKEN}" />
   <script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>
   <script>
@@ -413,13 +413,13 @@ def render_paper_page(paper: dict, all_papers: list) -> str:
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="{esc(canonical)}" />
   <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="BenchBrief" />
-  <meta property="og:title" content="{esc(paper['title'])} — BenchBrief" />
+  <meta property="og:site_name" content="CytoBrief" />
+  <meta property="og:title" content="{esc(paper['title'])} — CytoBrief" />
   <meta property="og:description" content="{esc(desc)}" />
   <meta property="og:url" content="{esc(canonical)}" />
   <meta property="og:image" content="{SITE_URL}/assets/og-cover.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="{esc(paper['title'])} — BenchBrief" />
+  <meta name="twitter:title" content="{esc(paper['title'])} — CytoBrief" />
   <meta name="twitter:description" content="{esc(desc)}" />
   <meta name="twitter:image" content="{SITE_URL}/assets/og-cover.jpg" />
   <script type="application/ld+json">{json_ld}</script>
@@ -436,7 +436,7 @@ def render_paper_page(paper: dict, all_papers: list) -> str:
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
         </div>
         <div>
-          <span class="font-editorial text-xl font-semibold tracking-tight text-[#171614] dark:text-[#f5f2eb] group-hover:text-[#0f5132] dark:group-hover:text-emerald-400">BenchBrief</span>
+          <span class="font-editorial text-xl font-semibold tracking-tight text-[#171614] dark:text-[#f5f2eb] group-hover:text-[#0f5132] dark:group-hover:text-emerald-400">CytoBrief</span>
           <span class="hidden sm:inline text-xs text-stone-500 dark:text-stone-400 ml-2">60-sec biology</span>
         </div>
       </a>
@@ -510,7 +510,7 @@ def render_paper_page(paper: dict, all_papers: list) -> str:
 
   <footer class="mt-12 border-t border-[#e5dfd3] dark:border-stone-800 py-6">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-xs text-stone-500 dark:text-stone-400">
-      <span>BenchBrief · Curated by Shivam Saini · Founder &amp; Editor</span>
+      <span>CytoBrief · Curated by Shivam Saini · Founder &amp; Editor</span>
       <div class="flex items-center gap-4">
         <a href="mailto:{FOUNDER_EMAIL}" class="hover:underline">Contact</a>
         <a href="/" class="hover:underline">Front Page</a>
@@ -558,8 +558,8 @@ def render_index_html(papers: list) -> str:
     item_list = {
         "@context": "https://schema.org",
         "@type": "WebSite",
-        "name": "BenchBrief",
-        "alternateName": "BenchBrief — 60-Second Biology Research",
+        "name": "CytoBrief",
+        "alternateName": "CytoBrief — 60-Second Biology Research",
         "url": f"{SITE_URL}/",
         "description": "60-second peer-reviewed biology and biotech research briefs curated by Shivam Saini across 13 life-science domains.",
         "publisher": {"@type": "Person", "name": "Shivam Saini"},
@@ -598,7 +598,7 @@ def render_index_html(papers: list) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BenchBrief — 60-Second Biology &amp; Biotech Research</title>
+  <title>CytoBrief — 60-Second Biology &amp; Biotech Research</title>
   <meta name="google-site-verification" content="{GSC_TOKEN}" />
   <script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>
   <script>
@@ -610,19 +610,19 @@ def render_index_html(papers: list) -> str:
       if (typeof window.gtag === 'function') window.gtag('event', eventName, params || {{}});
     }};
   </script>
-  <meta name="description" content="BenchBrief delivers {len(papers)}+ peer-reviewed biology and biotech research briefs in 60 seconds across AI in Bio, Cancer &amp; Immunology, CRISPR, Neuroscience, Pharmacology, and more — curated by Shivam Saini." />
-  <meta name="keywords" content="BenchBrief, biology research summaries, 60-second biology, biotech news, CRISPR, AI in biology, cancer immunology, neuroscience, pharmacology, life sciences brief" />
+  <meta name="description" content="CytoBrief delivers {len(papers)}+ peer-reviewed biology and biotech research briefs in 60 seconds across AI in Bio, Cancer &amp; Immunology, CRISPR, Neuroscience, Pharmacology, and more — curated by Shivam Saini." />
+  <meta name="keywords" content="CytoBrief, biology research summaries, 60-second biology, biotech news, CRISPR, AI in biology, cancer immunology, neuroscience, pharmacology, life sciences brief" />
   <meta name="author" content="Shivam Saini" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="{SITE_URL}/" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="BenchBrief" />
-  <meta property="og:title" content="BenchBrief — 60-Second Biology &amp; Biotech Research" />
+  <meta property="og:site_name" content="CytoBrief" />
+  <meta property="og:title" content="CytoBrief — 60-Second Biology &amp; Biotech Research" />
   <meta property="og:description" content="{len(papers)}+ peer-reviewed biology and biotech papers distilled into 60-second briefs with key findings, wet-lab caveats, and evidence stages." />
   <meta property="og:url" content="{SITE_URL}/" />
   <meta property="og:image" content="{SITE_URL}/assets/og-cover.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="BenchBrief — 60-Second Biology &amp; Biotech Research" />
+  <meta name="twitter:title" content="CytoBrief — 60-Second Biology &amp; Biotech Research" />
   <meta name="twitter:description" content="{len(papers)}+ peer-reviewed biology and biotech papers distilled into 60-second briefs with key findings and wet-lab caveats." />
   <meta name="twitter:image" content="{SITE_URL}/assets/og-cover.jpg" />
   <script type="application/ld+json">{json.dumps(item_list, ensure_ascii=False)}</script>
@@ -641,7 +641,7 @@ def render_index_html(papers: list) -> str:
         </div>
         <div>
           <div class="flex items-center gap-2">
-            <span class="font-editorial text-2xl font-semibold leading-none text-[#171614] dark:text-[#f5f2eb]">BenchBrief</span>
+            <span class="font-editorial text-2xl font-semibold leading-none text-[#171614] dark:text-[#f5f2eb]">CytoBrief</span>
             <span id="briefCountBadge" class="px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider bg-[#0f5132]/12 dark:bg-emerald-400/15 text-[#0f5132] dark:text-emerald-300">• {len(papers)} BRIEFS</span>
           </div>
           <p class="text-[11px] text-stone-500 dark:text-stone-400 mt-0.5">Curated by Shivam Saini · 60-sec biology</p>
@@ -718,7 +718,7 @@ def render_index_html(papers: list) -> str:
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
       <div>
         <div class="flex items-center gap-2">
-          <span class="font-editorial text-lg font-semibold text-[#171614] dark:text-[#f5f2eb]">BenchBrief</span>
+          <span class="font-editorial text-lg font-semibold text-[#171614] dark:text-[#f5f2eb]">CytoBrief</span>
           <span class="text-xs text-stone-400">·</span>
           <span class="text-xs text-stone-600 dark:text-stone-400">Curated by Shivam Saini · Founder &amp; Editor</span>
         </div>
@@ -754,7 +754,7 @@ def render_index_html(papers: list) -> str:
       <div class="p-5 space-y-4">
         <div class="rounded-xl p-3.5 border border-[#0f5132]/20 dark:border-emerald-400/25 bg-[#0f5132]/[0.06] dark:bg-emerald-400/10 space-y-1">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-[#171614] dark:text-[#f5f2eb]">BenchBrief Weekly</span>
+            <span class="text-xs font-bold text-[#171614] dark:text-[#f5f2eb]">CytoBrief Weekly</span>
             <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider bg-[#0f5132]/15 dark:bg-emerald-400/20 text-[#0f5132] dark:text-emerald-300">100% Free</span>
           </div>
           <p class="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
@@ -778,7 +778,7 @@ def render_index_html(papers: list) -> str:
     <div class="bg-white dark:bg-[#191816] rounded-2xl shadow-2xl border border-[#e5dfd3] dark:border-stone-800 w-full max-w-md overflow-hidden">
       <div class="p-5 border-b border-[#e5dfd3] dark:border-stone-800 flex items-center justify-between">
         <div>
-          <h2 class="font-editorial text-xl font-medium text-[#171614] dark:text-[#f5f2eb]">Partner with BenchBrief</h2>
+          <h2 class="font-editorial text-xl font-medium text-[#171614] dark:text-[#f5f2eb]">Partner with CytoBrief</h2>
           <p class="text-xs text-stone-500 dark:text-stone-400 mt-0.5">Reach PhD researchers, biotech founders &amp; R&amp;D scientists.</p>
         </div>
         <button id="closeSponsorBtn" type="button" class="p-1.5 rounded-lg text-stone-400 hover:text-stone-600 dark:hover:text-stone-200 hover:bg-stone-100 dark:hover:bg-stone-800">
@@ -793,7 +793,7 @@ def render_index_html(papers: list) -> str:
           <span class="text-xs font-mono font-semibold text-[#171614] dark:text-stone-200">{FOUNDER_EMAIL}</span>
           <button id="copyEmailBtn" type="button" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-[#0f5132]/12 text-[#0f5132] dark:text-emerald-300 hover:bg-[#0f5132]/20">Copy</button>
         </div>
-        <a href="mailto:{FOUNDER_EMAIL}?subject=BenchBrief%20Sponsorship%20Inquiry" class="block w-full text-center py-2.5 px-4 rounded-xl text-sm font-semibold bg-[#0f5132] dark:bg-emerald-400 text-[#faf8f5] dark:text-stone-950 hover:opacity-95 transition-opacity">Email Founder Directly ↗</a>
+        <a href="mailto:{FOUNDER_EMAIL}?subject=CytoBrief%20Sponsorship%20Inquiry" class="block w-full text-center py-2.5 px-4 rounded-xl text-sm font-semibold bg-[#0f5132] dark:bg-emerald-400 text-[#faf8f5] dark:text-stone-950 hover:opacity-95 transition-opacity">Email Founder Directly ↗</a>
       </div>
     </div>
   </div>
@@ -803,7 +803,7 @@ def render_index_html(papers: list) -> str:
 
   <noscript>
     <div style="max-width:800px;margin:2rem auto;padding:1rem;">
-      <h1>BenchBrief — 60-Second Biology &amp; Biotech Research</h1>
+      <h1>CytoBrief — 60-Second Biology &amp; Biotech Research</h1>
       <ul>{noscript_links}</ul>
     </div>
   </noscript>
@@ -1354,7 +1354,7 @@ def render_index_html(papers: list) -> str:
       // HORIZONTAL PARTNER & DIGEST BANNER
       htmlOut += `<section class="mt-12 rounded-2xl p-6 sm:p-8 bg-[#171614] dark:bg-[#1c1a17] text-[#f7f4ee] flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
         <div class="space-y-1.5 max-w-xl">
-          <span class="text-[10px] font-mono uppercase tracking-widest text-emerald-400">BenchBrief Weekly · Free</span>
+          <span class="text-[10px] font-mono uppercase tracking-widest text-emerald-400">CytoBrief Weekly · Free</span>
           <h3 class="font-editorial text-2xl font-medium">Never miss a breakthrough across 13 biology domains.</h3>
           <p class="text-xs sm:text-sm text-stone-300">Every Monday at 8:00 AM, get the 5 highest-signal papers of the week with real evidence stages and wet-lab caveats.</p>
         </div>
