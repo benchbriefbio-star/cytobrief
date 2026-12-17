@@ -1,6 +1,30 @@
 [
   {
     "id": "bb-001",
+    "slug": "slc5a12-driven-usp10-lactylation-degrades-mhc-ii-to-fuel-anti-pd-1-resis",
+    "title": "SLC5A12-Driven USP10 Lactylation Degrades MHC-II to Fuel Anti-PD-1 Resistance in Liver Cancer",
+    "category": "Cancer & Immuno",
+    "stage": "Mouse Model",
+    "source": "Clinical and Translational Medicine",
+    "date": "Dec 2026",
+    "f1": "Integrative bioinformatics and clinical tissue validation in anti-PD-1-resistant hepatocellular carcinoma (HCC) identified the lactate transporter SLC5A12 as a driver of immunotherapy resistance, poor prognosis, and dendritic cell (DC) dysfunction.",
+    "f2": "Mechanistically, SLC5A12-mediated lactate accumulation drove lactylation of USP10, disrupting its interaction with MHC-II and triggering K48-linked ubiquitin-proteasome degradation of MHC-II.",
+    "f3": "AI-assisted virtual screening identified the natural flavonoid Q3G-Gall, which reduced cellular lactylation, restored DC antigen presentation, and synergized with anti-PD-1 therapy to suppress HCC progression in subcutaneous and orthotopic mouse models without overt toxicity.",
+    "caveat": "Therapeutic synergy of Q3G-Gall with anti-PD-1 was demonstrated only in preclinical mouse HCC models—pharmacokinetics, human dosing, and clinical safety of targeting the SLC5A12–USP10–MHC-II axis remain untested.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43113518/",
+    "quiz_q": "Which deubiquitinase undergoes SLC5A12-mediated lactylation to trigger MHC-II degradation and anti-PD-1 resistance in HCC?",
+    "opts": [
+      "USP7",
+      "USP10",
+      "OTUB1"
+    ],
+    "quiz_ans": 1,
+    "image_url": "",
+    "read_sec": 45,
+    "if_tier": "<=10"
+  },
+  {
+    "id": "bb-002",
     "slug": "socs3-drives-telomere-damage-and-oxidative-stress-via-nf-b-in-neonatal-h",
     "title": "SOCS3 Drives Telomere Damage and Oxidative Stress via NF-κB in Neonatal HIE",
     "category": "Pharmacology",
@@ -24,7 +48,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-002",
+    "id": "bb-003",
     "slug": "tgf-inhibition-rescues-reactive-vcp-mutant-als-astrocyte-sub-states",
     "title": "TGF-β Inhibition Rescues Reactive VCP-Mutant ALS Astrocyte Sub-States",
     "category": "Neuroscience",
@@ -48,7 +72,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-003",
+    "id": "bb-004",
     "slug": "pre-infusion-il-15-predicts-severe-car-t-neurotoxicity-and-non-relapse-m",
     "title": "Pre-Infusion IL-15 Predicts Severe CAR-T Neurotoxicity and Non-Relapse Mortality",
     "category": "Cancer & Immuno",
@@ -72,7 +96,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-004",
+    "id": "bb-005",
     "slug": "global-phage-adapter-map-enables-programmable-targeting-of-klebsiella-an",
     "title": "Global Phage Adapter Map Enables Programmable Targeting of Klebsiella and Acinetobacter",
     "category": "Microbiology",
@@ -96,7 +120,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-005",
+    "id": "bb-006",
     "slug": "peritumoral-gabaergic-neurons-suppress-glioblastoma-via-tumor-gababr-sig",
     "title": "Peritumoral GABAergic Neurons Suppress Glioblastoma via Tumor GABABR Signaling",
     "category": "Cancer & Immuno",
@@ -120,7 +144,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-006",
+    "id": "bb-007",
     "slug": "long-covid-patient-autoantibodies-causally-trigger-nerve-damage-in-mice",
     "title": "Long COVID patient autoantibodies causally trigger nerve damage in mice",
     "category": "Neuroscience",
@@ -144,7 +168,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-007",
+    "id": "bb-008",
     "slug": "bone-innervating-sensory-neurons-release-fgf9-to-drive-fracture-healing",
     "title": "Bone-innervating sensory neurons release FGF9 to drive fracture healing",
     "category": "Neuroscience",
@@ -168,7 +192,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-008",
+    "id": "bb-009",
     "slug": "simulated-ai-physician-panel-hits-83-2-accuracy-in-sequential-diagnosis",
     "title": "Simulated AI physician panel hits 83.2% accuracy in sequential diagnosis",
     "category": "AI in Bio",
@@ -192,7 +216,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-009",
+    "id": "bb-010",
     "slug": "large-language-model-outperforms-physicians-on-complex-diagnostic-reason",
     "title": "Large language model outperforms physicians on complex diagnostic reasoning",
     "category": "AI in Bio",
@@ -216,7 +240,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-010",
+    "id": "bb-011",
     "slug": "biomni-ai-agent-autonomously-executes-biomedical-workflows-across-25-dom",
     "title": "Biomni AI agent autonomously executes biomedical workflows across 25 domains",
     "category": "AI in Bio",
@@ -240,7 +264,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-011",
+    "id": "bb-012",
     "slug": "bimagrumab-plus-semaglutide-cuts-body-weight-by-17-8-kg-in-phase-2-obesi",
     "title": "Bimagrumab plus semaglutide cuts body weight by 17.8 kg in phase 2 obesity trial",
     "category": "Pharmacology",
@@ -264,7 +288,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-012",
+    "id": "bb-013",
     "slug": "oral-fecal-transplant-boosts-first-line-immunotherapy-response-to-80-in",
     "title": "Oral fecal transplant boosts first-line immunotherapy response to 80% in NSCLC",
     "category": "Cancer & Immuno",
@@ -288,7 +312,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-013",
+    "id": "bb-014",
     "slug": "general-purpose-frontier-llms-beat-specialized-clinical-ai-tools-on-medi",
     "title": "General-purpose frontier LLMs beat specialized clinical AI tools on medical benchmarks",
     "category": "AI in Bio",
@@ -312,7 +336,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-014",
+    "id": "bb-015",
     "slug": "cd19-car-t-zorpo-cel-induces-drug-free-remission-in-22-of-24-autoimmune",
     "title": "CD19 CAR-T Zorpo-cel induces drug-free remission in 22 of 24 autoimmune patients",
     "category": "Cancer & Immuno",
@@ -336,7 +360,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-015",
+    "id": "bb-016",
     "slug": "modifiable-risk-factors-drove-37-8-of-global-cancer-cases-in-2022",
     "title": "Modifiable risk factors drove 37.8% of global cancer cases in 2022",
     "category": "Cancer & Immuno",
@@ -360,7 +384,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-016",
+    "id": "bb-017",
     "slug": "sleepfm-predicts-130-diseases-from-a-single-night-of-polysomnography",
     "title": "SleepFM predicts 130 diseases from a single night of polysomnography",
     "category": "AI in Bio",
@@ -384,7 +408,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-017",
+    "id": "bb-018",
     "slug": "chatgpt-health-undertriages-52-of-gold-standard-medical-emergencies",
     "title": "ChatGPT Health undertriages 52% of gold-standard medical emergencies",
     "category": "AI in Bio",
@@ -408,7 +432,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-018",
+    "id": "bb-019",
     "slug": "public-users-with-llms-fail-to-beat-controls-on-medical-advice-in-rct",
     "title": "Public users with LLMs fail to beat controls on medical advice in RCT",
     "category": "AI in Bio",
@@ -432,7 +456,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-019",
+    "id": "bb-020",
     "slug": "medhelm-benchmarks-nine-frontier-llms-across-121-real-world-clinical-tas",
     "title": "MedHELM benchmarks nine frontier LLMs across 121 real-world clinical tasks",
     "category": "AI in Bio",
@@ -456,7 +480,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-020",
+    "id": "bb-021",
     "slug": "open-medgemma-vision-language-models-boost-medical-image-qa-and-triage",
     "title": "Open MedGemma vision-language models boost medical image QA and triage",
     "category": "AI in Bio",
@@ -480,7 +504,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-021",
+    "id": "bb-022",
     "slug": "candida-albicans-teams-with-f-nucleatum-via-flo9-radd-to-accelerate-crc",
     "title": "Candida albicans teams with F. nucleatum via Flo9-RadD to accelerate CRC",
     "category": "Microbiology",
@@ -504,7 +528,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-022",
+    "id": "bb-023",
     "slug": "il-12-armored-anti-trem2-car-t-cells-clear-solid-tumors-via-macrophages",
     "title": "IL-12-armored anti-TREM2 CAR T cells clear solid tumors via macrophages",
     "category": "Cancer & Immuno",
@@ -528,7 +552,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-023",
+    "id": "bb-024",
     "slug": "macrophage-gdf15-drives-a-tumor-immune-neural-circuit-in-cancer-cachexia",
     "title": "Macrophage GDF15 drives a tumor-immune-neural circuit in cancer cachexia",
     "category": "Cancer & Immuno",
@@ -552,7 +576,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-024",
+    "id": "bb-025",
     "slug": "b7-h3-antibody-drug-conjugate-hs-20093-achieves-52-3-response-in-sclc",
     "title": "B7-H3 antibody-drug conjugate HS-20093 achieves 52.3% response in SCLC",
     "category": "Cancer & Immuno",
@@ -576,7 +600,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-025",
+    "id": "bb-026",
     "slug": "blocking-usp7-lowers-trex1-to-restore-cgas-sting-immunity-after-radiatio",
     "title": "Blocking USP7 lowers TREX1 to restore cGAS-STING immunity after radiation",
     "category": "Cancer & Immuno",
@@ -600,7 +624,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-026",
+    "id": "bb-027",
     "slug": "igll5-b-cells-disassemble-tertiary-lymphoid-structures-via-ltbetar-block",
     "title": "IGLL5+ B Cells Disassemble Tertiary Lymphoid Structures via LTbetaR Blockade",
     "category": "Cancer & Immuno",
@@ -624,7 +648,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-027",
+    "id": "bb-028",
     "slug": "lymph-node-colonization-builds-myeloid-caf-niches-that-suppress-systemic",
     "title": "Lymph Node Colonization Builds Myeloid-CAF Niches That Suppress Systemic Immunity",
     "category": "Cancer & Immuno",
@@ -648,7 +672,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-028",
+    "id": "bb-029",
     "slug": "il-12-armored-macrophage-targeted-car-t-cells-reprogram-solid-tumors",
     "title": "IL-12-Armored Macrophage-Targeted CAR-T Cells Reprogram Solid Tumors",
     "category": "Cancer & Immuno",
@@ -672,7 +696,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-029",
+    "id": "bb-030",
     "slug": "knowledge-graph-pretraining-boosts-pathology-foundation-model-on-rare-ca",
     "title": "Knowledge-Graph Pretraining Boosts Pathology Foundation Model on Rare Cancers",
     "category": "AI in Bio",
@@ -696,7 +720,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-030",
+    "id": "bb-031",
     "slug": "deeprare-multi-agent-llm-system-improves-rare-disease-diagnosis-across-2",
     "title": "DeepRare Multi-Agent LLM System Improves Rare Disease Diagnosis Across 2,919 Diseases",
     "category": "AI in Bio",
@@ -720,7 +744,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-031",
+    "id": "bb-032",
     "slug": "middle-meningeal-artery-embolization-slashes-subdural-hematoma-recurrenc",
     "title": "Middle Meningeal Artery Embolization Slashes Subdural Hematoma Recurrence",
     "category": "Neuroscience",
@@ -744,7 +768,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-032",
+    "id": "bb-033",
     "slug": "evolocumab-prevents-first-major-cardiac-events-in-high-risk-diabetes",
     "title": "Evolocumab Prevents First Major Cardiac Events in High-Risk Diabetes",
     "category": "Pharmacology",
@@ -768,7 +792,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-033",
+    "id": "bb-034",
     "slug": "digitalis-glycosides-cut-worsening-heart-failure-events-without-lowering",
     "title": "Digitalis Glycosides Cut Worsening Heart Failure Events Without Lowering Death",
     "category": "Pharmacology",
@@ -792,7 +816,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-034",
+    "id": "bb-035",
     "slug": "moderate-caffeinated-coffee-and-tea-linked-to-lower-dementia-risk",
     "title": "Moderate Caffeinated Coffee and Tea Linked to Lower Dementia Risk",
     "category": "Neuroscience",
@@ -816,7 +840,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-035",
+    "id": "bb-036",
     "slug": "late-window-tenecteplase-improves-recovery-in-non-lvo-ischemic-stroke",
     "title": "Late-Window Tenecteplase Improves Recovery in Non-LVO Ischemic Stroke",
     "category": "Neuroscience",
@@ -840,7 +864,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-036",
+    "id": "bb-037",
     "slug": "us-adult-obesity-projected-to-reach-126-million-46-9-by-2035",
     "title": "US Adult Obesity Projected to Reach 126 Million (46.9%) by 2035",
     "category": "Longevity & Aging",
@@ -864,7 +888,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-037",
+    "id": "bb-038",
     "slug": "overview-of-the-federal-2025-2030-dietary-guidelines-for-americans",
     "title": "Overview of the Federal 2025-2030 Dietary Guidelines for Americans",
     "category": "Longevity & Aging",
@@ -888,7 +912,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-038",
+    "id": "bb-039",
     "slug": "stereotactic-radiation-beats-whole-brain-rt-for-5-to-20-brain-metastases",
     "title": "Stereotactic Radiation Beats Whole-Brain RT for 5 to 20 Brain Metastases",
     "category": "Cancer & Immuno",
@@ -912,7 +936,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-039",
+    "id": "bb-040",
     "slug": "three-decade-us-trends-in-the-five-leading-cancer-deaths-under-age-50",
     "title": "Three-Decade US Trends in the Five Leading Cancer Deaths Under Age 50",
     "category": "Cancer & Immuno",
@@ -936,7 +960,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-040",
+    "id": "bb-041",
     "slug": "ai-scribes-cut-clinician-documentation-time-by-16-minutes-per-8-patient",
     "title": "AI Scribes Cut Clinician Documentation Time by 16 Minutes per 8 Patient Hours",
     "category": "AI in Bio",
@@ -960,7 +984,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-041",
+    "id": "bb-042",
     "slug": "single-dose-in-vivo-base-editor-verve-102-cuts-ldl-cholesterol-by-62",
     "title": "Single-Dose In Vivo Base Editor VERVE-102 Cuts LDL Cholesterol by 62%",
     "category": "CRISPR",
@@ -984,7 +1008,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-042",
+    "id": "bb-043",
     "slug": "apixaban-halves-clinically-relevant-bleeding-vs-rivaroxaban-in-acute-vte",
     "title": "Apixaban Halves Clinically Relevant Bleeding vs Rivaroxaban in Acute VTE",
     "category": "Pharmacology",
@@ -1008,7 +1032,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-043",
+    "id": "bb-044",
     "slug": "finerenone-slows-egfr-decline-in-non-diabetic-chronic-kidney-disease",
     "title": "Finerenone Slows eGFR Decline in Non-Diabetic Chronic Kidney Disease",
     "category": "Pharmacology",
@@ -1032,7 +1056,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-044",
+    "id": "bb-045",
     "slug": "ultrasound-catheter-fibrinolysis-cuts-early-collapse-in-pulmonary-emboli",
     "title": "Ultrasound Catheter Fibrinolysis Cuts Early Collapse in Pulmonary Embolism",
     "category": "Pharmacology",
@@ -1056,7 +1080,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-045",
+    "id": "bb-046",
     "slug": "oral-ras-on-inhibitor-daraxonrasib-shows-activity-in-ras-mutated-pdac",
     "title": "Oral RAS(ON) Inhibitor Daraxonrasib Shows Activity in RAS-Mutated PDAC",
     "category": "Cancer & Immuno",
@@ -1080,7 +1104,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-046",
+    "id": "bb-047",
     "slug": "left-atrial-appendage-closure-matches-noacs-on-stroke-and-cuts-bleeding",
     "title": "Left Atrial Appendage Closure Matches NOACs on Stroke and Cuts Bleeding",
     "category": "Pharmacology",
@@ -1104,7 +1128,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-047",
+    "id": "bb-048",
     "slug": "left-atrial-appendage-closure-fails-to-match-medical-care-in-high-risk-a",
     "title": "Left atrial appendage closure fails to match medical care in high-risk AFib",
     "category": "Pharmacology",
@@ -1128,7 +1152,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-048",
+    "id": "bb-049",
     "slug": "perioperative-enfortumab-vedotin-plus-pembrolizumab-cuts-bladder-cancer",
     "title": "Perioperative enfortumab vedotin plus pembrolizumab cuts bladder cancer recurrence",
     "category": "Cancer & Immuno",
@@ -1152,7 +1176,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-049",
+    "id": "bb-050",
     "slug": "oral-ras-on-inhibitor-daraxonrasib-doubles-survival-in-metastatic-pancre",
     "title": "Oral RAS(ON) inhibitor daraxonrasib doubles survival in metastatic pancreatic cancer",
     "category": "Cancer & Immuno",
@@ -1176,7 +1200,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-050",
+    "id": "bb-051",
     "slug": "treating-the-blood-brain-barrier-itself-as-a-repair-target-in-disease-an",
     "title": "Treating the blood–brain barrier itself as a repair target in disease and aging",
     "category": "Neuroscience",
@@ -1200,7 +1224,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-051",
+    "id": "bb-052",
     "slug": "central-and-peripheral-neuroimmune-targets-complement-neurodegeneration",
     "title": "Central and peripheral neuroimmune targets complement neurodegeneration drugs",
     "category": "Neuroscience",
@@ -1224,7 +1248,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-052",
+    "id": "bb-053",
     "slug": "targeting-autophagy-to-curb-tumor-initiation-boost-chemo-and-aid-immunot",
     "title": "Targeting autophagy to curb tumor initiation, boost chemo, and aid immunotherapy",
     "category": "Cancer & Immuno",
@@ -1248,7 +1272,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-053",
+    "id": "bb-054",
     "slug": "lessons-and-hurdles-in-the-renewed-push-to-drug-the-pi3k-akt-mtor-pathwa",
     "title": "Lessons and hurdles in the renewed push to drug the PI3K/AKT/mTOR pathway",
     "category": "Cancer & Immuno",
@@ -1272,7 +1296,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-054",
+    "id": "bb-055",
     "slug": "supersaturation-unifies-lipid-and-amorphous-formulations-for-oral-drug-d",
     "title": "Supersaturation unifies lipid and amorphous formulations for oral drug delivery",
     "category": "Pharmacology",
@@ -1296,7 +1320,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-055",
+    "id": "bb-056",
     "slug": "obesity-drug-pipeline-expands-from-glp-1-to-multi-receptor-amylin-and-or",
     "title": "Obesity drug pipeline expands from GLP-1 to multi-receptor, amylin, and oral agents",
     "category": "Pharmacology",
@@ -1320,7 +1344,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-056",
+    "id": "bb-057",
     "slug": "next-wave-jak-and-stat-inhibitors-expand-into-emerging-clinical-indicati",
     "title": "Next-wave JAK and STAT inhibitors expand into emerging clinical indications",
     "category": "Pharmacology",
@@ -1344,7 +1368,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-057",
+    "id": "bb-058",
     "slug": "anti-cd19-car-t-cells-drive-drug-free-remission-in-lupus-sparking-broade",
     "title": "Anti-CD19 CAR T cells drive drug-free remission in lupus, sparking broader trials",
     "category": "Cancer & Immuno",
@@ -1368,7 +1392,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-058",
+    "id": "bb-059",
     "slug": "ai-driven-therapeutic-target-identification-breakthroughs-and-selection",
     "title": "AI-driven therapeutic target identification: breakthroughs and selection limits",
     "category": "AI in Bio",
@@ -1392,7 +1416,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-059",
+    "id": "bb-060",
     "slug": "closing-the-translational-gap-for-ai-models-in-drug-discovery",
     "title": "Closing the translational gap for AI models in drug discovery",
     "category": "AI in Bio",
@@ -1416,7 +1440,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-060",
+    "id": "bb-061",
     "slug": "mpox-multi-clade-emergence-demands-integrated-surveillance-and-equitable",
     "title": "Mpox multi-clade emergence demands integrated surveillance and equitable tools",
     "category": "Microbiology",
@@ -1440,7 +1464,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-061",
+    "id": "bb-062",
     "slug": "soil-fungal-diversity-terrestrial-ecosystem-functions-and-human-pressure",
     "title": "Soil fungal diversity, terrestrial ecosystem functions, and human pressures",
     "category": "Ecology & Evolution",
@@ -1464,7 +1488,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-062",
+    "id": "bb-063",
     "slug": "aquatic-plastic-debris-forms-a-microbial-hub-for-pathogens-and-drug-resi",
     "title": "Aquatic plastic debris forms a microbial hub for pathogens and drug resistance",
     "category": "Ecology & Evolution",
@@ -1488,7 +1512,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-063",
+    "id": "bb-064",
     "slug": "how-rising-temperatures-and-extreme-weather-intensify-antimicrobial-resi",
     "title": "How rising temperatures and extreme weather intensify antimicrobial resistance",
     "category": "Microbiology",
@@ -1512,7 +1536,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-064",
+    "id": "bb-065",
     "slug": "next-generation-probiotics-confront-colonization-resistance-and-safety-h",
     "title": "Next-generation probiotics confront colonization resistance and safety hurdles",
     "category": "Microbiology",
@@ -1536,7 +1560,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-065",
+    "id": "bb-066",
     "slug": "how-climate-extremes-reshape-plant-pathogen-host-microbiome-interactions",
     "title": "How climate extremes reshape plant pathogen–host–microbiome interactions",
     "category": "Plant & Agri",
@@ -1560,7 +1584,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-066",
+    "id": "bb-067",
     "slug": "revisiting-microbial-keystone-taxa-mechanisms-prediction-and-control",
     "title": "Revisiting microbial keystone taxa: mechanisms, prediction, and control",
     "category": "Microbiology",
@@ -1584,7 +1608,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-067",
+    "id": "bb-068",
     "slug": "molecular-and-ecological-determinants-shaping-bacteriophage-host-range",
     "title": "Molecular and ecological determinants shaping bacteriophage host range",
     "category": "Microbiology",
@@ -1608,7 +1632,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-068",
+    "id": "bb-069",
     "slug": "targeting-the-microbiome-as-a-biomarker-and-adjunct-in-cancer-therapy",
     "title": "Targeting the Microbiome as a Biomarker and Adjunct in Cancer Therapy",
     "category": "Cancer & Immuno",
@@ -1632,7 +1656,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-069",
+    "id": "bb-070",
     "slug": "microbial-phosphorus-adaptive-evolution-theory-links-nutrient-scarcity-a",
     "title": "Microbial Phosphorus Adaptive Evolution Theory Links Nutrient Scarcity Across Scales",
     "category": "Microbiology",
@@ -1656,7 +1680,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-070",
+    "id": "bb-071",
     "slug": "human-stem-cell-based-embryo-models-advance-developmental-biology-amid-f",
     "title": "Human Stem Cell-Based Embryo Models Advance Developmental Biology Amid Fidelity Hurdles",
     "category": "Stem Cells & Regen",
@@ -1680,7 +1704,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-071",
+    "id": "bb-072",
     "slug": "new-technologies-for-probing-dna-loops-cohesin-biology-and-sister-chroma",
     "title": "New Technologies for Probing DNA Loops, Cohesin Biology, and Sister Chromatid Cohesion",
     "category": "Cell & Molecular",
@@ -1704,7 +1728,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-072",
+    "id": "bb-073",
     "slug": "systems-level-epigenetic-dysregulation-as-a-driver-and-therapeutic-targe",
     "title": "Systems-Level Epigenetic Dysregulation as a Driver and Therapeutic Target in Ageing",
     "category": "Longevity & Aging",
@@ -1728,7 +1752,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-073",
+    "id": "bb-074",
     "slug": "exploring-quantum-computing-for-spatiotemporal-single-cell-omics-and-cel",
     "title": "Exploring Quantum Computing for Spatiotemporal Single-Cell Omics and Cell-Based Therapies",
     "category": "AI in Bio",
@@ -1752,7 +1776,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-074",
+    "id": "bb-075",
     "slug": "coupled-phase-separation-links-3d-biomolecular-condensates-and-2d-membra",
     "title": "Coupled Phase Separation Links 3D Biomolecular Condensates and 2D Membrane Lipid Rafts",
     "category": "Cell & Molecular",
@@ -1776,7 +1800,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-075",
+    "id": "bb-076",
     "slug": "three-dimensions-of-lipid-droplet-diversity-composition-spatial-organiza",
     "title": "Three Dimensions of Lipid Droplet Diversity: Composition, Spatial Organization, and Organelle Contacts",
     "category": "Cell & Molecular",
@@ -1800,7 +1824,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-076",
+    "id": "bb-077",
     "slug": "inflammaging-gives-mutant-blood-stem-cells-a-selective-edge-in-clonal-ha",
     "title": "Inflammaging Gives Mutant Blood Stem Cells a Selective Edge in Clonal Haematopoiesis",
     "category": "Longevity & Aging",
@@ -1824,7 +1848,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-077",
+    "id": "bb-078",
     "slug": "advancing-human-tissue-stem-cell-derived-organoids-toward-greater-comple",
     "title": "Advancing Human Tissue Stem Cell-Derived Organoids Toward Greater Complexity and Clinical Use",
     "category": "Stem Cells & Regen",
@@ -1848,7 +1872,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-078",
+    "id": "bb-079",
     "slug": "subcellular-localization-drives-protein-moonlighting-and-disease-when-mi",
     "title": "Subcellular Localization Drives Protein Moonlighting and Disease When Misregulated",
     "category": "Cell & Molecular",
@@ -1872,7 +1896,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-079",
+    "id": "bb-080",
     "slug": "how-extracellular-vesicle-targeting-and-intracellular-fate-limit-therape",
     "title": "How Extracellular Vesicle Targeting and Intracellular Fate Limit Therapeutic Nanovehicles",
     "category": "Cell & Molecular",
@@ -1896,7 +1920,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-080",
+    "id": "bb-081",
     "slug": "oral-non-peptide-glp-1-agonist-orforglipron-beats-oral-semaglutide-on-hb",
     "title": "Oral Non-Peptide GLP-1 Agonist Orforglipron Beats Oral Semaglutide on HbA1c in ACHIEVE-3",
     "category": "Pharmacology",
@@ -1920,7 +1944,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-081",
+    "id": "bb-082",
     "slug": "continuing-or-stepping-down-tirzepatide-preserves-weight-loss-over-112-w",
     "title": "Continuing or Stepping Down Tirzepatide Preserves Weight Loss Over 112 Weeks in SURMOUNT-MAINTAIN",
     "category": "Pharmacology",
@@ -1944,7 +1968,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-082",
+    "id": "bb-083",
     "slug": "oral-savolitinib-plus-osimertinib-nearly-doubles-pfs-over-chemo-in-met-a",
     "title": "Oral Savolitinib Plus Osimertinib Nearly Doubles PFS Over Chemo in MET-Amplified EGFR NSCLC",
     "category": "Cancer & Immuno",
@@ -1968,7 +1992,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-083",
+    "id": "bb-084",
     "slug": "aldosterone-synthase-inhibitor-baxdrostat-cuts-24-hour-blood-pressure-in",
     "title": "Aldosterone Synthase Inhibitor Baxdrostat Cuts 24-Hour Blood Pressure in Resistant Hypertension",
     "category": "Pharmacology",
@@ -1992,7 +2016,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-084",
+    "id": "bb-085",
     "slug": "once-weekly-semaglutide-cuts-heavy-drinking-days-in-alcohol-use-disorder",
     "title": "Once-Weekly Semaglutide Cuts Heavy Drinking Days in Alcohol Use Disorder With Obesity",
     "category": "Pharmacology",
@@ -2016,7 +2040,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-085",
+    "id": "bb-086",
     "slug": "pembrolizumab-plus-weekly-paclitaxel-extends-survival-in-platinum-resist",
     "title": "Pembrolizumab Plus Weekly Paclitaxel Extends Survival in Platinum-Resistant Ovarian Cancer",
     "category": "Cancer & Immuno",
@@ -2040,7 +2064,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-086",
+    "id": "bb-087",
     "slug": "audit-of-2-5-million-biomedical-papers-highlights-the-threat-of-fabricat",
     "title": "Audit of 2.5 Million Biomedical Papers Highlights the Threat of Fabricated Citations",
     "category": "AI in Bio",
@@ -2064,7 +2088,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-087",
+    "id": "bb-088",
     "slug": "ai-supported-mammography-matches-double-reading-on-interval-cancers-with",
     "title": "AI-Supported Mammography Matches Double Reading on Interval Cancers With Higher Sensitivity",
     "category": "AI in Bio",
@@ -2088,7 +2112,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-088",
+    "id": "bb-089",
     "slug": "global-consensus-renames-pcos-to-polyendocrine-metabolic-ovarian-syndrom",
     "title": "Global Consensus Renames PCOS to Polyendocrine Metabolic Ovarian Syndrome (PMOS)",
     "category": "Cell & Molecular",
@@ -2112,7 +2136,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-089",
+    "id": "bb-090",
     "slug": "vitamin-c-inhibits-acsl4-to-counter-iron-driven-ferro-aging-in-aged-prim",
     "title": "Vitamin C inhibits ACSL4 to counter iron-driven 'ferro-aging' in aged primates",
     "category": "Longevity & Aging",
@@ -2136,7 +2160,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-090",
+    "id": "bb-091",
     "slug": "mint-protein-language-model-natively-captures-multi-protein-interactions",
     "title": "MINT protein language model natively captures multi-protein interactions and mutational effects",
     "category": "AI in Bio",
@@ -2160,7 +2184,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-091",
+    "id": "bb-092",
     "slug": "correcting-for-extrinsic-mortality-raises-intrinsic-human-lifespan-herit",
     "title": "Correcting for extrinsic mortality raises intrinsic human lifespan heritability above 50%",
     "category": "Longevity & Aging",
@@ -2184,7 +2208,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-092",
+    "id": "bb-093",
     "slug": "70-human-ipsc-cortical-organoids-show-diverse-autism-mutations-converge",
     "title": "70 human iPSC cortical organoids show diverse autism mutations converge on shared gene networks",
     "category": "Stem Cells & Regen",
@@ -2208,7 +2232,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-093",
+    "id": "bb-094",
     "slug": "path2space-predicts-spatial-transcriptomics-from-breast-cancer-pathology",
     "title": "Path2Space predicts spatial transcriptomics from breast cancer pathology slides to forecast therapy",
     "category": "AI in Bio",
@@ -2232,7 +2256,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-094",
+    "id": "bb-095",
     "slug": "brain2qwerty-decodes-typed-sentences-noninvasively-from-human-meg-brain",
     "title": "Brain2Qwerty decodes typed sentences noninvasively from human MEG brain activity",
     "category": "Neuroscience",
@@ -2256,7 +2280,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-095",
+    "id": "bb-096",
     "slug": "llms-paired-with-search-algorithms-guide-strategy-aware-retrosynthesis-a",
     "title": "LLMs paired with search algorithms guide strategy-aware retrosynthesis and reaction mechanisms",
     "category": "Pharmacology",
@@ -2280,7 +2304,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-096",
+    "id": "bb-097",
     "slug": "clinical-profiling-maps-two-convergent-resistance-routes-to-ras-molecula",
     "title": "Clinical profiling maps two convergent resistance routes to RAS molecular glue daraxonrasib",
     "category": "Cancer & Immuno",
@@ -2304,7 +2328,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-097",
+    "id": "bb-098",
     "slug": "separate-stimulus-and-context-neurons-in-human-medial-temporal-lobe-comb",
     "title": "Separate stimulus and context neurons in human medial temporal lobe combine memories flexibly",
     "category": "Neuroscience",
@@ -2328,7 +2352,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-098",
+    "id": "bb-099",
     "slug": "deepmet-chemical-language-model-anticipates-and-discovers-dozens-of-unkn",
     "title": "DeepMet chemical language model anticipates and discovers dozens of unknown mammalian metabolites",
     "category": "AI in Bio",
@@ -2352,7 +2376,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-099",
+    "id": "bb-100",
     "slug": "network-pharmacology-and-docking-predict-multi-target-actions-of-huaiqih",
     "title": "Network pharmacology and docking predict multi-target actions of Huaiqihuang in myocarditis",
     "category": "Pharmacology",
@@ -2376,7 +2400,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-100",
+    "id": "bb-101",
     "slug": "germinal-designs-nanomolar-epitope-targeted-antibodies-with-low-n-experi",
     "title": "Germinal designs nanomolar epitope-targeted antibodies with low-n experimental screening",
     "category": "AI in Bio",
@@ -2400,7 +2424,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-101",
+    "id": "bb-102",
     "slug": "goji-berry-pectin-forms-a-dual-configuration-glycan-scaffold-that-reliev",
     "title": "Goji berry pectin forms a dual-configuration glycan scaffold that relieves gut inflammation in mice",
     "category": "Plant & Agri",
@@ -2424,7 +2448,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-102",
+    "id": "bb-103",
     "slug": "scbasecount-uses-an-ai-agent-to-curate-a-502-million-cell-standardized-s",
     "title": "scBaseCount uses an AI agent to curate a 502-million-cell standardized single-cell repository",
     "category": "AI in Bio",
@@ -2448,7 +2472,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-103",
+    "id": "bb-104",
     "slug": "trem2-agonist-antibody-al002-misses-primary-cognitive-endpoint-in-phase",
     "title": "TREM2 agonist antibody AL002 misses primary cognitive endpoint in phase 2 Alzheimer's trial",
     "category": "Neuroscience",
@@ -2472,7 +2496,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-104",
+    "id": "bb-105",
     "slug": "colonic-stem-cells-retain-ap-1-epigenetic-memory-of-colitis-for-over-100",
     "title": "Colonic stem cells retain AP-1 epigenetic memory of colitis for over 100 days to speed tumor growth",
     "category": "Cancer & Immuno",
@@ -2496,7 +2520,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-105",
+    "id": "bb-106",
     "slug": "multi-modal-colorectal-cancer-atlas-maps-spatial-neutrophil-niches-and-k",
     "title": "Multi-modal colorectal cancer atlas maps spatial neutrophil niches and KRAS-driven polarization",
     "category": "Cancer & Immuno",
@@ -2520,7 +2544,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-106",
+    "id": "bb-107",
     "slug": "akkermansia-extracellular-vesicles-reverse-colitis-linked-cognitive-decl",
     "title": "Akkermansia extracellular vesicles reverse colitis-linked cognitive decline via gut-brain serotonin",
     "category": "Microbiology",
@@ -2544,7 +2568,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-107",
+    "id": "bb-108",
     "slug": "annevo-mixture-of-experts-genomic-language-model-enables-accurate-ab-ini",
     "title": "ANNEVO mixture-of-experts genomic language model enables accurate ab initio gene annotation",
     "category": "AI in Bio",
@@ -2568,7 +2592,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-108",
+    "id": "bb-109",
     "slug": "first-in-class-kras-g12d-degrader-setidegrasib-shows-phase-1-activity-in",
     "title": "First-in-class KRAS G12D degrader setidegrasib shows phase 1 activity in lung and pancreatic cancer",
     "category": "Cancer & Immuno",
@@ -2592,7 +2616,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-109",
+    "id": "bb-110",
     "slug": "single-cell-foundation-models-plateau-early-and-lack-llm-style-data-scal",
     "title": "Single-cell foundation models plateau early and lack LLM-style data scaling laws",
     "category": "AI in Bio",
@@ -2616,7 +2640,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-110",
+    "id": "bb-111",
     "slug": "defensepredictor-uses-protein-language-models-to-uncover-hidden-bacteria",
     "title": "DefensePredictor uses protein language models to uncover hidden bacterial antiphage systems",
     "category": "Microbiology",
@@ -2640,7 +2664,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-111",
+    "id": "bb-112",
     "slug": "perioperative-apalutamide-improves-5-year-metastasis-free-survival-in-hi",
     "title": "Perioperative apalutamide improves 5-year metastasis-free survival in high-risk prostate cancer",
     "category": "Cancer & Immuno",
@@ -2664,7 +2688,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-112",
+    "id": "bb-113",
     "slug": "massively-parallel-reporter-assay-maps-221-412-human-trait-variants-at-s",
     "title": "Massively parallel reporter assay maps 221,412 human trait variants at single-base resolution",
     "category": "Cell & Molecular",
@@ -2688,7 +2712,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-113",
+    "id": "bb-114",
     "slug": "pathogenfinder2-uses-protein-language-models-to-predict-pathogenicity-in",
     "title": "PathogenFinder2 uses protein language models to predict pathogenicity in novel bacteria",
     "category": "AI in Bio",
@@ -2712,7 +2736,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-114",
+    "id": "bb-115",
     "slug": "head-to-head-benchmark-of-five-spatial-transcriptomics-platforms-across",
     "title": "Head-to-Head Benchmark of Five Spatial Transcriptomics Platforms Across Six FFPE Cancer Types",
     "category": "Cell & Molecular",
@@ -2736,7 +2760,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-115",
+    "id": "bb-116",
     "slug": "35-year-swedish-birth-cohort-shows-autism-male-to-female-ratio-nears-par",
     "title": "35-Year Swedish Birth Cohort Shows Autism Male-to-Female Ratio Nears Parity by Age 20",
     "category": "Neuroscience",
@@ -2760,7 +2784,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-116",
+    "id": "bb-117",
     "slug": "captus-phylogenomics-pipeline-reconciles-gene-tree-conflict-across-3-100",
     "title": "Captus Phylogenomics Pipeline Reconciles Gene-Tree Conflict Across 3,100 Cucurbitales Plant Species",
     "category": "Ecology & Evolution",
@@ -2784,7 +2808,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-117",
+    "id": "bb-118",
     "slug": "txpert-combines-biological-knowledge-graphs-to-predict-unseen-genetic-pe",
     "title": "TxPert Combines Biological Knowledge Graphs to Predict Unseen Genetic Perturbation Responses",
     "category": "AI in Bio",
@@ -2808,7 +2832,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-118",
+    "id": "bb-119",
     "slug": "chemberta-3-releases-an-open-source-training-and-benchmarking-framework",
     "title": "ChemBERTa-3 Releases an Open-Source Training and Benchmarking Framework for Chemical Foundation Models",
     "category": "AI in Bio",
@@ -2832,7 +2856,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-119",
+    "id": "bb-120",
     "slug": "ancient-dna-from-15-836-west-eurasians-uncovers-pervasive-directional-se",
     "title": "Ancient DNA From 15,836 West Eurasians Uncovers Pervasive Directional Selection Over 10,000 Years",
     "category": "Ecology & Evolution",
@@ -2856,7 +2880,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-120",
+    "id": "bb-121",
     "slug": "sensory-neurons-build-a-collagen-barrier-via-cgrp-ramp1-to-block-immunit",
     "title": "Sensory Neurons Build a Collagen Barrier via CGRP-RAMP1 to Block Immunity in Breast Cancer",
     "category": "Cancer & Immuno",
@@ -2880,7 +2904,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-121",
+    "id": "bb-122",
     "slug": "registry-of-14-979-adults-links-specific-antibiotics-to-gut-microbiome-s",
     "title": "Registry of 14,979 Adults Links Specific Antibiotics to Gut Microbiome Shifts 4–8 Years Later",
     "category": "Microbiology",
@@ -2904,7 +2928,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-122",
+    "id": "bb-123",
     "slug": "22-million-cell-perturb-seq-atlas-maps-context-specific-regulators-in-pr",
     "title": "22-Million-Cell Perturb-Seq Atlas Maps Context-Specific Regulators in Primary Human CD4+ T Cells",
     "category": "Cell & Molecular",
@@ -2928,7 +2952,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-123",
+    "id": "bb-124",
     "slug": "genome-wide-crispri-screen-in-human-ipsc-neurons-uncovers-crl5socs4-as-a",
     "title": "Genome-Wide CRISPRi Screen in Human iPSC Neurons Uncovers CRL5SOCS4 as a Tau Regulator",
     "category": "CRISPR",
@@ -2952,7 +2976,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-124",
+    "id": "bb-125",
     "slug": "4d-whole-cell-simulation-captures-the-complete-100-minute-life-cycle-of",
     "title": "4D Whole-Cell Simulation Captures the Complete 100-Minute Life Cycle of Minimal Bacterium JCVI-syn3A",
     "category": "Cell & Molecular",
@@ -2976,7 +3000,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-125",
+    "id": "bb-126",
     "slug": "agrollm-cuts-agricultural-ai-hallucinations-using-textbook-rag-and-symbo",
     "title": "AgroLLM Cuts Agricultural AI Hallucinations Using Textbook RAG and Symbolic Agronomic Rules",
     "category": "Plant & Agri",
@@ -3000,7 +3024,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-126",
+    "id": "bb-127",
     "slug": "multi-evolve-combines-protein-language-models-and-epistasis-for-single-r",
     "title": "MULTI-evolve Combines Protein Language Models and Epistasis for Single-Round 10-Fold Engineering",
     "category": "AI in Bio",
@@ -3024,7 +3048,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-127",
+    "id": "bb-128",
     "slug": "gwas-of-27-885-patients-links-glp1r-and-gipr-variants-to-glp-1-weight-lo",
     "title": "GWAS of 27,885 Patients Links GLP1R and GIPR Variants to GLP-1 Weight Loss and Nausea",
     "category": "Pharmacology",
@@ -3048,7 +3072,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-128",
+    "id": "bb-129",
     "slug": "starling-generates-condition-aware-disordered-protein-ensembles-and-desi",
     "title": "STARLING Generates Condition-Aware Disordered Protein Ensembles and Designs Sequences in Seconds",
     "category": "AI in Bio",
@@ -3072,7 +3096,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-129",
+    "id": "bb-130",
     "slug": "cross-species-transcriptomic-clocks-reveal-modular-hallmarks-of-mammalia",
     "title": "Cross-Species Transcriptomic Clocks Reveal Modular Hallmarks of Mammalian Aging and Mortality",
     "category": "Longevity & Aging",
@@ -3096,7 +3120,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-130",
+    "id": "bb-131",
     "slug": "2-4-million-cell-multiomic-human-retina-atlas-maps-over-110-cell-types-a",
     "title": "2.4-Million-Cell Multiomic Human Retina Atlas Maps Over 110 Cell Types and Disease Variants",
     "category": "Cell & Molecular",
@@ -3120,7 +3144,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-131",
+    "id": "bb-132",
     "slug": "big-scape-2-0-and-big-slice-2-0-accelerate-genome-mining-across-260-630",
     "title": "BiG-SCAPE 2.0 and BiG-SLiCE 2.0 Accelerate Genome Mining Across 260,630 Gene Clusters",
     "category": "Microbiology",
@@ -3144,7 +3168,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-132",
+    "id": "bb-133",
     "slug": "personalized-neoantigen-mrna-vaccines-induce-multi-year-t-cell-immunity",
     "title": "Personalized Neoantigen mRNA Vaccines Induce Multi-Year T Cell Immunity in Adjuvant TNBC",
     "category": "Cancer & Immuno",
@@ -3168,7 +3192,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-133",
+    "id": "bb-134",
     "slug": "datopotamab-deruxtecan-extends-survival-over-chemotherapy-in-untreated-a",
     "title": "Datopotamab Deruxtecan Extends Survival Over Chemotherapy in Untreated Advanced TNBC",
     "category": "Cancer & Immuno",
@@ -3192,7 +3216,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-134",
+    "id": "bb-135",
     "slug": "ferroptotic-cancer-cells-release-gpx4-to-suppress-dendritic-cells-via-zp",
     "title": "Ferroptotic Cancer Cells Release GPX4 to Suppress Dendritic Cells via ZP3 Receptors",
     "category": "Cancer & Immuno",
@@ -3216,7 +3240,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-135",
+    "id": "bb-136",
     "slug": "biomolecular-condensates-sustain-equilibrium-ph-gradients-without-active",
     "title": "Biomolecular Condensates Sustain Equilibrium pH Gradients Without Active Transporters",
     "category": "Cell & Molecular",
@@ -3240,7 +3264,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-136",
+    "id": "bb-137",
     "slug": "pcwg4-updates-prostate-cancer-trial-endpoints-pet-imaging-criteria-and-e",
     "title": "PCWG4 Updates Prostate Cancer Trial Endpoints, PET Imaging Criteria, and Earlier-Stage Design",
     "category": "Cancer & Immuno",
@@ -3264,7 +3288,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-137",
+    "id": "bb-138",
     "slug": "single-cell-multiomics-links-hippocampal-neurogenesis-chromatin-shifts-t",
     "title": "Single-Cell Multiomics Links Hippocampal Neurogenesis Chromatin Shifts to SuperAging and Alzheimer's",
     "category": "Neuroscience",
@@ -3288,7 +3312,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-138",
+    "id": "bb-139",
     "slug": "vagal-to-sympathetic-brain-circuit-suppresses-antitumor-immunity-in-lung",
     "title": "Vagal-to-Sympathetic Brain Circuit Suppresses Antitumor Immunity in Lung Cancer",
     "category": "Cancer & Immuno",
@@ -3312,7 +3336,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-139",
+    "id": "bb-140",
     "slug": "leak-proof-pdbbind-split-exposes-data-leakage-and-improves-binding-affin",
     "title": "Leak-proof PDBBind split exposes data leakage and improves binding affinity generalization",
     "category": "Pharmacology",
@@ -3336,7 +3360,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-140",
+    "id": "bb-141",
     "slug": "dreamlet-scales-cohort-level-single-cell-differential-expression-to-1-4",
     "title": "Dreamlet scales cohort-level single-cell differential expression to 1.4 million brain nuclei",
     "category": "Cell & Molecular",
@@ -3360,7 +3384,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-141",
+    "id": "bb-142",
     "slug": "cellvoyager-ai-agent-autonomously-designs-and-runs-single-cell-rna-seq-a",
     "title": "CellVoyager AI agent autonomously designs and runs single-cell RNA-seq analyses",
     "category": "AI in Bio",
@@ -3384,7 +3408,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-142",
+    "id": "bb-143",
     "slug": "lumi-lab-self-driving-ai-platform-discovers-brominated-lipids-for-lung-m",
     "title": "LUMI-lab self-driving AI platform discovers brominated lipids for lung mRNA delivery",
     "category": "AI in Bio",
@@ -3408,7 +3432,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-143",
+    "id": "bb-144",
     "slug": "cell-segmentation-errors-distort-spatial-transcriptomics-and-local-facto",
     "title": "Cell segmentation errors distort spatial transcriptomics—and local factorization fixes them",
     "category": "Cell & Molecular",
@@ -3432,7 +3456,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-144",
+    "id": "bb-145",
     "slug": "transcriptformer-learns-a-generative-cell-atlas-across-1-53-billion-year",
     "title": "TranscriptFormer learns a generative cell atlas across 1.53 billion years of evolution",
     "category": "AI in Bio",
@@ -3456,7 +3480,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-145",
+    "id": "bb-146",
     "slug": "herro-boosts-nanopore-simplex-read-accuracy-up-to-100-fold-for-single-pl",
     "title": "HERRO boosts nanopore simplex read accuracy up to 100-fold for single-platform T2T assembly",
     "category": "Cell & Molecular",
@@ -3480,7 +3504,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-146",
+    "id": "bb-147",
     "slug": "drosophila-nerve-cord-connectome-maps-how-descending-brain-inputs-organi",
     "title": "Drosophila nerve cord connectome maps how descending brain inputs organize motor communities",
     "category": "Neuroscience",
@@ -3504,7 +3528,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-147",
+    "id": "bb-148",
     "slug": "ultrasonic-tailoring-of-dendrobium-polysaccharide-boosts-wheat-resistant",
     "title": "Ultrasonic tailoring of Dendrobium polysaccharide boosts wheat resistant starch by 43.8%",
     "category": "Plant & Agri",
@@ -3528,7 +3552,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-148",
+    "id": "bb-149",
     "slug": "perturb-dbit-enables-80-000-guide-spatial-crispr-screening-of-total-rna",
     "title": "Perturb-DBiT enables 80,000-guide spatial CRISPR screening of total RNA in intact tissues",
     "category": "CRISPR",
@@ -3552,7 +3576,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-149",
+    "id": "bb-150",
     "slug": "benchmark-of-10-single-cell-foundation-models-shows-task-specific-tools",
     "title": "Benchmark of 10 single-cell foundation models shows task-specific tools still rival them",
     "category": "AI in Bio",
@@ -3576,7 +3600,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-150",
+    "id": "bb-151",
     "slug": "complete-diploid-hg002-human-genome-benchmark-covers-99-4-of-both-haplot",
     "title": "Complete diploid HG002 human genome benchmark covers 99.4% of both haplotypes",
     "category": "Cell & Molecular",
@@ -3600,7 +3624,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-151",
+    "id": "bb-152",
     "slug": "unified-adult-fruit-fly-brain-and-cord-connectome-reveals-distributed-mo",
     "title": "Unified adult fruit fly brain-and-cord connectome reveals distributed motor control circuits",
     "category": "Neuroscience",
@@ -3624,7 +3648,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-152",
+    "id": "bb-153",
     "slug": "hifiasm-ont-achieves-near-telomere-to-telomere-genome-assembly-from-stan",
     "title": "hifiasm (ONT) achieves near-telomere-to-telomere genome assembly from standard nanopore reads",
     "category": "Cell & Molecular",
@@ -3648,7 +3672,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-153",
+    "id": "bb-154",
     "slug": "nupack-4-accelerates-nucleic-acid-ensemble-analysis-up-to-120-fold-for-3",
     "title": "NUPACK 4 accelerates nucleic acid ensemble analysis up to 120-fold for 30,000-nt designs",
     "category": "Cell & Molecular",
@@ -3672,7 +3696,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-154",
+    "id": "bb-155",
     "slug": "drugclip-screens-500-million-compounds-across-10-000-human-proteins-up-t",
     "title": "DrugCLIP screens 500 million compounds across 10,000 human proteins up to 10M-fold faster",
     "category": "Pharmacology",
@@ -3696,7 +3720,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-155",
+    "id": "bb-156",
     "slug": "updated-orthofinder-boosts-orthogroup-accuracy-by-7-while-cutting-runtim",
     "title": "Updated OrthoFinder boosts orthogroup accuracy by 7% while cutting runtime RAM",
     "category": "Ecology & Evolution",
@@ -3720,7 +3744,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-156",
+    "id": "bb-157",
     "slug": "genome-language-models-design-viable-bacteriophages-that-overcome-resist",
     "title": "Genome language models design viable bacteriophages that overcome resistant E. coli",
     "category": "Microbiology",
@@ -3744,7 +3768,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-157",
+    "id": "bb-158",
     "slug": "complete-male-drosophila-cns-connectome-maps-166-700-neurons-and-sex-spe",
     "title": "Complete male Drosophila CNS connectome maps 166,700 neurons and sex-specific brain hotspots",
     "category": "Neuroscience",
@@ -3768,7 +3792,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-158",
+    "id": "bb-159",
     "slug": "phold-uses-protein-structures-to-annotate-over-half-of-bacteriophage-gen",
     "title": "Phold uses protein structures to annotate over half of bacteriophage genes",
     "category": "Microbiology",
@@ -3792,7 +3816,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-159",
+    "id": "bb-160",
     "slug": "snail-plots-and-a-new-snail-score-standardize-genome-assembly-quality-ac",
     "title": "Snail plots and a new snail score standardize genome assembly quality across taxa",
     "category": "Cell & Molecular",
@@ -3816,7 +3840,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-160",
+    "id": "bb-161",
     "slug": "sacituzumab-govitecan-plus-pembrolizumab-extends-progression-free-surviv",
     "title": "Sacituzumab govitecan plus pembrolizumab extends progression-free survival in advanced TNBC",
     "category": "Cancer & Immuno",
@@ -3840,7 +3864,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-161",
+    "id": "bb-162",
     "slug": "runs-n-poses-benchmark-shows-deep-learning-cofolding-models-mostly-memor",
     "title": "Runs N' Poses benchmark shows deep learning cofolding models mostly memorize ligand poses",
     "category": "AI in Bio",
@@ -3864,7 +3888,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-162",
+    "id": "bb-163",
     "slug": "foldmason-scales-multiple-protein-structure-alignment-to-hundreds-of-tho",
     "title": "FoldMason scales multiple protein structure alignment to hundreds of thousands of structures",
     "category": "Cell & Molecular",
@@ -3888,7 +3912,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-163",
+    "id": "bb-164",
     "slug": "piperine-binds-ampk-and-triggers-g2-m-arrest-and-apoptosis-in-luminal-a",
     "title": "Piperine binds AMPK and triggers G2/M arrest and apoptosis in luminal A breast cancer cells",
     "category": "Pharmacology",
@@ -3912,7 +3936,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-164",
+    "id": "bb-165",
     "slug": "phase-3-evoke-trials-show-oral-semaglutide-fails-to-slow-early-alzheimer",
     "title": "Phase 3 evoke trials show oral semaglutide fails to slow early Alzheimer's disease",
     "category": "Neuroscience",
@@ -3936,7 +3960,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-165",
+    "id": "bb-166",
     "slug": "magnesium-isoglycyrrhizinate-protects-hyperglycemic-mice-from-acetaminop",
     "title": "Magnesium isoglycyrrhizinate protects hyperglycemic mice from acetaminophen liver injury",
     "category": "Pharmacology",
@@ -3960,7 +3984,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-166",
+    "id": "bb-167",
     "slug": "insulin-boosts-akt-gsk-3-signaling-and-cuts-tau-phosphorylation-in-sh-sy",
     "title": "Insulin boosts AKT/GSK-3β signaling and cuts tau phosphorylation in SH-SY5Y cells",
     "category": "Neuroscience",
@@ -3984,7 +4008,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-167",
+    "id": "bb-168",
     "slug": "melatonin-rescues-diabetic-bone-formation-via-macrophage-nrf2-and-m2-cro",
     "title": "Melatonin rescues diabetic bone formation via macrophage NRF2 and M2 crosstalk",
     "category": "Stem Cells & Regen",
@@ -4008,7 +4032,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-168",
+    "id": "bb-169",
     "slug": "p-akt-links-pi3k-akt-mtor-activation-to-pd-l1-and-poor-survival-in-oral",
     "title": "p-AKT links PI3K/AKT/mTOR activation to PD-L1 and poor survival in oral cancer",
     "category": "Cancer & Immuno",
@@ -4032,7 +4056,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-169",
+    "id": "bb-170",
     "slug": "synovial-fibroblasts-drive-mdsc-glycolysis-in-rheumatoid-arthritis-via-t",
     "title": "Synovial fibroblasts drive MDSC glycolysis in rheumatoid arthritis via TREM1",
     "category": "Cancer & Immuno",
@@ -4056,7 +4080,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-170",
+    "id": "bb-171",
     "slug": "macrophage-pim1-kinase-drives-atherosclerosis-via-ppar-regulated-cd36-up",
     "title": "Macrophage PIM1 kinase drives atherosclerosis via PPARγ-regulated CD36 uptake",
     "category": "Cell & Molecular",
@@ -4080,7 +4104,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-171",
+    "id": "bb-172",
     "slug": "tumor-lactate-upregulates-esm1-to-blunt-dna-damage-and-cd8-t-cell-infilt",
     "title": "Tumor lactate upregulates ESM1 to blunt DNA damage and CD8+ T cell infiltration",
     "category": "Cancer & Immuno",
@@ -4104,7 +4128,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-172",
+    "id": "bb-173",
     "slug": "oral-6-gingerol-eases-diet-induced-metabolic-and-depressive-deficits-in",
     "title": "Oral 6-gingerol eases diet-induced metabolic and depressive deficits in rats",
     "category": "Pharmacology",
@@ -4128,7 +4152,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-173",
+    "id": "bb-174",
     "slug": "hif-1-coordinates-fasn-and-glut3-to-drive-colorectal-cancer-lung-metasta",
     "title": "HIF-1α coordinates FASN and GLUT3 to drive colorectal cancer lung metastasis",
     "category": "Cancer & Immuno",
@@ -4152,7 +4176,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-174",
+    "id": "bb-175",
     "slug": "treadmill-exercise-curbs-sarcopenic-obesity-in-mice-by-blocking-ferropto",
     "title": "Treadmill exercise curbs sarcopenic obesity in mice by blocking ferroptosis",
     "category": "Cell & Molecular",
@@ -4176,7 +4200,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-175",
+    "id": "bb-176",
     "slug": "expanded-encode-registry-catalogs-2-37-million-human-cis-regulatory-elem",
     "title": "Expanded ENCODE registry catalogs 2.37 million human cis-regulatory elements",
     "category": "Cell & Molecular",
@@ -4200,7 +4224,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-176",
+    "id": "bb-177",
     "slug": "targeting-slc2a3-driven-lactate-metabolism-curbs-lung-cancer-bone-metast",
     "title": "Targeting SLC2A3-driven lactate metabolism curbs lung cancer bone metastasis",
     "category": "Cancer & Immuno",
@@ -4224,7 +4248,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-177",
+    "id": "bb-178",
     "slug": "encode-re2g-maps-over-92-million-human-enhancer-gene-regulatory-interact",
     "title": "ENCODE-rE2G maps over 92 million human enhancer-gene regulatory interactions",
     "category": "Cell & Molecular",
@@ -4248,7 +4272,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-178",
+    "id": "bb-179",
     "slug": "membrain-v2-automates-membrane-segmentation-and-particle-picking-in-cryo",
     "title": "MemBrain v2 automates membrane segmentation and particle picking in cryo-ET",
     "category": "AI in Bio",
@@ -4272,7 +4296,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-179",
+    "id": "bb-180",
     "slug": "tahoe-100m-profiles-100-million-cancer-cells-across-1-100-drug-dose-cond",
     "title": "Tahoe-100M profiles 100 million cancer cells across 1,100 drug-dose conditions",
     "category": "Cell & Molecular",
@@ -4296,7 +4320,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-180",
+    "id": "bb-181",
     "slug": "state-model-predicts-single-cell-perturbation-responses-across-unseen-co",
     "title": "State model predicts single-cell perturbation responses across unseen contexts",
     "category": "AI in Bio",
@@ -4320,7 +4344,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-181",
+    "id": "bb-182",
     "slug": "maaslin-3-separates-abundance-and-prevalence-signals-in-microbiome-studi",
     "title": "MaAsLin 3 separates abundance and prevalence signals in microbiome studies",
     "category": "Microbiology",
@@ -4344,7 +4368,7 @@
     "if_tier": "10-30"
   },
   {
-    "id": "bb-182",
+    "id": "bb-183",
     "slug": "yolo-benchmark-identifies-top-models-for-real-time-apple-fruitlet-counti",
     "title": "YOLO benchmark identifies top models for real-time apple fruitlet counting",
     "category": "Plant & Agri",
@@ -4368,7 +4392,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-183",
+    "id": "bb-184",
     "slug": "universal-cell-embedding-maps-36-million-cells-across-eight-species-zero",
     "title": "Universal Cell Embedding maps 36 million cells across eight species zero-shot",
     "category": "AI in Bio",
@@ -4392,7 +4416,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-184",
+    "id": "bb-185",
     "slug": "multi-agent-ai-robin-discovers-ripasudil-for-dry-macular-degeneration-in",
     "title": "Multi-agent AI Robin discovers ripasudil for dry macular degeneration in vitro",
     "category": "AI in Bio",
@@ -4416,7 +4440,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-185",
+    "id": "bb-186",
     "slug": "open-source-evo-2-models-and-designs-genomes-across-all-domains-of-life",
     "title": "Open-source Evo 2 models and designs genomes across all domains of life",
     "category": "AI in Bio",
@@ -4440,7 +4464,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-186",
+    "id": "bb-187",
     "slug": "alphagenome-predicts-multimodal-regulatory-tracks-at-1-bp-resolution-acr",
     "title": "AlphaGenome predicts multimodal regulatory tracks at 1 bp resolution across 1 Mb",
     "category": "AI in Bio",
@@ -4464,7 +4488,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-187",
+    "id": "bb-188",
     "slug": "multi-agent-ai-co-scientist-generates-and-validates-aml-drug-repurposing",
     "title": "Multi-agent AI Co-Scientist generates and validates AML drug repurposing leads",
     "category": "AI in Bio",
@@ -4488,7 +4512,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-188",
+    "id": "bb-189",
     "slug": "iq-tree-3-adds-mixture-models-concordance-factors-and-dating-to-phylogen",
     "title": "IQ-TREE 3 adds mixture models, concordance factors, and dating to phylogenomics",
     "category": "Ecology & Evolution",
@@ -4512,7 +4536,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-189",
+    "id": "bb-190",
     "slug": "engineered-nasal-bacteria-deliver-appetite-hormones-straight-from-nose-t",
     "title": "Engineered Nasal Bacteria Deliver Appetite Hormones Straight From Nose to Brain",
     "category": "Microbiology",
@@ -4536,7 +4560,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-190",
+    "id": "bb-191",
     "slug": "hypoxia-driven-nfkbiz-macrophages-fuel-anti-pd-1-resistance-in-liver-can",
     "title": "Hypoxia-Driven NFKBIZ+ Macrophages Fuel Anti-PD-1 Resistance in Liver Cancer",
     "category": "Cancer & Immuno",
@@ -4560,7 +4584,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-191",
+    "id": "bb-192",
     "slug": "engineered-virus-disguises-tumors-as-pig-tissue-to-trigger-hyperacute-im",
     "title": "Engineered Virus Disguises Tumors as Pig Tissue to Trigger Hyperacute Immune Rejection",
     "category": "Cancer & Immuno",
@@ -4584,7 +4608,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-192",
+    "id": "bb-193",
     "slug": "ai-model-reads-b-and-t-cell-receptors-to-diagnose-multiple-diseases-from",
     "title": "AI Model Reads B and T Cell Receptors to Diagnose Multiple Diseases From One Blood Draw",
     "category": "AI in Bio",
@@ -4608,7 +4632,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-193",
+    "id": "bb-194",
     "slug": "young-immune-vesicles-recharge-aged-dendritic-cells-to-boost-mrna-vaccin",
     "title": "Young Immune Vesicles Recharge Aged Dendritic Cells to Boost mRNA Vaccines",
     "category": "Longevity & Aging",
@@ -4632,7 +4656,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-194",
+    "id": "bb-195",
     "slug": "co-delivered-helper-mrnas-prime-cells-to-boost-non-viral-lnp-dna-deliver",
     "title": "Co-Delivered Helper mRNAs Prime Cells to Boost Non-Viral LNP DNA Delivery",
     "category": "Cell & Molecular",
@@ -4656,7 +4680,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-195",
+    "id": "bb-196",
     "slug": "engineered-stealth-car-nk-cells-evade-host-immune-rejection-in-mice",
     "title": "Engineered Stealth CAR-NK Cells Evade Host Immune Rejection in Mice",
     "category": "Cancer & Immuno",
@@ -4680,7 +4704,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-196",
+    "id": "bb-197",
     "slug": "nanoparticle-and-gate-biosensor-fires-only-when-immune-cells-actively-ki",
     "title": "Nanoparticle 'AND-Gate' Biosensor Fires Only When Immune Cells Actively Kill Tumors",
     "category": "Biosensors",
@@ -4704,7 +4728,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-197",
+    "id": "bb-198",
     "slug": "single-course-in-vivo-crispr-therapy-ctx310-targets-liver-angptl3-for-li",
     "title": "Single-Course In Vivo CRISPR Therapy CTX310 Targets Liver ANGPTL3 for Lipids",
     "category": "CRISPR",
@@ -4728,7 +4752,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-198",
+    "id": "bb-199",
     "slug": "first-patient-reaches-one-full-year-off-dialysis-with-a-crispr-edited-pi",
     "title": "First Patient Reaches One Full Year Off Dialysis With a CRISPR-Edited Pig Kidney",
     "category": "CRISPR",
@@ -4752,7 +4776,7 @@
     "if_tier": "<=10"
   },
   {
-    "id": "bb-199",
+    "id": "bb-200",
     "slug": "one-shot-in-body-crispr-infusion-cuts-hereditary-swelling-attacks-by-87",
     "title": "One-Shot In-Body CRISPR Infusion Cuts Hereditary Swelling Attacks by 87%",
     "category": "CRISPR",
@@ -4776,7 +4800,7 @@
     "if_tier": "50+"
   },
   {
-    "id": "bb-200",
+    "id": "bb-201",
     "slug": "mit-uses-lipid-nanoparticles-to-engineer-car-nk-cells-directly-inside-th",
     "title": "MIT Uses Lipid Nanoparticles to Engineer CAR-NK Cells Directly Inside the Body",
     "category": "Cancer & Immuno",
@@ -4800,7 +4824,7 @@
     "if_tier": "30-50"
   },
   {
-    "id": "bb-201",
+    "id": "bb-202",
     "slug": "google-s-open-cellgemma-ai-finds-drugs-that-sensitize-resistant-tumors-t",
     "title": "Google's Open CellGemma AI Finds Drugs That Sensitize Resistant Tumors to CAR-T",
     "category": "AI in Bio",
