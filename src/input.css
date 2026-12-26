@@ -16,3 +16,4 @@ html.dark body { background-color: #111110; color: #f5f2eb; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 article.bb-card { content-visibility: auto; contain-intrinsic-size: 560px; }
+#beehiivEmbedContainer iframe { width: 100% !important; max-width: 100% !important; }

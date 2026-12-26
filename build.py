@@ -363,7 +363,7 @@ def render_paper_page(paper: dict, all_papers: list) -> str:
             <span class="text-stone-500 dark:text-stone-400">{esc(rp['stage'])}</span>
           </div>
           <h3 class="font-editorial text-base font-medium leading-snug text-[#171614] dark:text-[#f5f2eb] group-hover:text-[#0f5132] dark:group-hover:text-emerald-300 transition-colors">{esc(rp['title'])}</h3>
-          <p class="text-xs text-stone-500 dark:text-stone-400 mt-2">{esc(rp['source'])} · {esc(rp['date'])} · {rp['read_sec']} sec</p>
+          <p class="text-xs text-stone-500 dark:text-stone-400 mt-2">{esc(rp['source'])} · {esc(rp['date'])} · <span class="whitespace-nowrap">{rp['read_sec']} sec</span></p>
         </a>"""
         for rp in related
     )
@@ -450,7 +450,7 @@ def render_paper_page(paper: dict, all_papers: list) -> str:
   <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10">
     <article class="bg-white dark:bg-[#191816] rounded-2xl border border-[#e5dfd3] dark:border-stone-800 overflow-hidden shadow-sm">
       <div class="h-1 w-full bg-[#0f5132] dark:bg-emerald-400"></div>
-      <div class="relative aspect-[16/7] w-full bg-stone-950 overflow-hidden">
+      <div class="relative aspect-[16/10] sm:aspect-[16/7] w-full bg-stone-950 overflow-hidden">
         <img src="{esc(cover_src)}" alt="{esc(paper['title'])}" class="w-full h-full object-cover opacity-90" />
         <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"></div>
         <div class="absolute top-4 left-4 flex flex-wrap items-center gap-2">
@@ -513,6 +513,7 @@ def render_paper_page(paper: dict, all_papers: list) -> str:
       <span>CytoBrief · Curated by Shivam Saini · Founder &amp; Editor</span>
       <div class="flex items-center gap-4">
         <a href="mailto:{FOUNDER_EMAIL}" class="hover:underline">Contact</a>
+        <a href="/sitemap.html" class="hover:underline">All Briefs Index</a>
         <a href="/" class="hover:underline">Front Page</a>
       </div>
     </div>
@@ -644,7 +645,7 @@ def render_index_html(papers: list) -> str:
             <span class="font-editorial text-2xl font-semibold leading-none text-[#171614] dark:text-[#f5f2eb]">CytoBrief</span>
             <span id="briefCountBadge" class="px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider bg-[#0f5132]/12 dark:bg-emerald-400/15 text-[#0f5132] dark:text-emerald-300">• {len(papers)} BRIEFS</span>
           </div>
-          <p class="text-[11px] text-stone-500 dark:text-stone-400 mt-0.5">Curated by Shivam Saini · 60-sec biology</p>
+          <p class="hidden sm:block text-[11px] text-stone-500 dark:text-stone-400 mt-0.5">Curated by Shivam Saini · 60-sec biology</p>
         </div>
       </button>
 
@@ -675,10 +676,12 @@ def render_index_html(papers: list) -> str:
       </div>
     </div>
 
-    <!-- DOMAIN & CONTROL RIBBON (Full-named larger pills + Impact Factor tier filter) -->
-    <div class="border-t border-[#e5dfd3]/80 dark:border-stone-800/80 bg-[#f7f4ee]/95 dark:bg-[#111110]/95">
+  </header>
+
+  <!-- DOMAIN & CONTROL RIBBON (Scrolls naturally so mobile screen stays open) -->
+  <section aria-label="Filters" class="border-b border-[#e5dfd3] dark:border-stone-800 bg-[#f7f4ee] dark:bg-[#111110]">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5">
-        <div id="domainBar" class="flex flex-wrap items-center gap-2"></div>
+        <div id="domainBar" class="flex flex-nowrap overflow-x-auto no-scrollbar sm:flex-wrap items-center gap-2 pb-0.5 sm:pb-0"></div>
       </div>
 
       <!-- Expandable extra domains drawer (never reorders top row) -->
@@ -697,7 +700,7 @@ def render_index_html(papers: list) -> str:
           <div class="flex items-center gap-2 shrink-0">
             <div class="relative flex-1 sm:flex-none">
               <svg class="w-3.5 h-3.5 text-stone-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-              <input id="searchInput" type="search" placeholder="Search {len(papers)} papers, genes, journals..." class="w-full sm:w-52 pl-8 pr-3 py-1.5 rounded-xl text-xs bg-white dark:bg-[#191816] border border-[#e2dcd0] dark:border-stone-700 text-[#171614] dark:text-white focus:outline-none focus:border-[#0f5132]" />
+              <input id="searchInput" type="search" placeholder="Search papers, genes..." class="w-full sm:w-60 pl-8 pr-3 py-1.5 rounded-xl text-xs bg-white dark:bg-[#191816] border border-[#e2dcd0] dark:border-stone-700 text-[#171614] dark:text-white focus:outline-none focus:border-[#0f5132]" />
             </div>
 
             <div class="inline-flex rounded-xl bg-[#ede8dd] dark:bg-stone-900 p-0.5 border border-[#e2dcd0] dark:border-stone-800 shrink-0">
@@ -707,8 +710,7 @@ def render_index_html(papers: list) -> str:
           </div>
         </div>
       </div>
-    </div>
-  </header>
+  </section>
 
   <!-- MAIN CONTENT -->
   <main id="appMain" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8"></main>
@@ -725,6 +727,7 @@ def render_index_html(papers: list) -> str:
         <p class="text-xs text-stone-500 dark:text-stone-400 mt-1">Peer-reviewed biology &amp; biotech papers distilled into 60-second briefs with real evidence stages and wet-lab caveats.</p>
       </div>
       <div class="flex flex-wrap items-center gap-3 text-xs">
+        <a href="/sitemap.html" class="px-3 py-1.5 rounded-lg border border-[#e2dcd0] dark:border-stone-700 font-semibold text-stone-700 dark:text-stone-300 hover:border-[#0f5132] transition-colors">All Briefs Index</a>
         <button id="footerSponsorBtn" type="button" class="px-3 py-1.5 rounded-lg border border-[#e2dcd0] dark:border-stone-700 font-semibold text-stone-700 dark:text-stone-300 hover:border-[#0f5132] transition-colors">Partner / Sponsor</button>
         <button id="footerSubscribeBtn" type="button" class="px-3 py-1.5 rounded-lg bg-[#0f5132] dark:bg-emerald-400 text-[#faf8f5] dark:text-stone-950 font-semibold hover:opacity-90 transition-opacity">Free Weekly Digest</button>
       </div>
@@ -762,7 +765,7 @@ def render_index_html(papers: list) -> str:
           </p>
         </div>
 
-        <div id="beehiivEmbedContainer" class="relative w-full min-h-[170px] rounded-xl overflow-hidden bg-[#faf8f4] dark:bg-stone-900/50 border border-[#e5dfd3] dark:border-stone-800">
+        <div id="beehiivEmbedContainer" class="relative w-full min-h-[170px] rounded-xl overflow-hidden [&_iframe]:!w-full [&_iframe]:!max-w-full bg-[#faf8f4] dark:bg-stone-900/50 border border-[#e5dfd3] dark:border-stone-800">
           <div id="beehiivLoader" class="absolute inset-0 flex flex-col items-center justify-center gap-2 text-xs text-stone-500 dark:text-stone-400 pointer-events-none">
             <div class="w-5 h-5 rounded-full border-2 border-[#0f5132] border-t-transparent animate-spin"></div>
             <span>Loading subscribe form...</span>
@@ -1001,7 +1004,7 @@ def render_index_html(papers: list) -> str:
       const counts = {{}};
       state.papers.forEach(p => {{ counts[p.category] = (counts[p.category] || 0) + 1; }});
       const primary = ALL_DOMAINS.slice(0, 4);
-      const extra = ALL_DOMAINS.slice(4);
+      const extra = ALL_DOMAINS.slice(4).filter(d => (counts[d] || 0) > 0 || state.category === d);
 
       const pillHtml = (name, count) => {{
         const active = state.category === name && !state.savedOnly;
@@ -1012,7 +1015,7 @@ def render_index_html(papers: list) -> str:
         const cntCls = active
           ? 'bg-white/20 dark:bg-black/15 text-current'
           : 'bg-[#f2ede2] dark:bg-stone-800 text-stone-600 dark:text-stone-400';
-        return `<button type="button" data-cat="${{esc(name)}}" class="cat-pill shrink-0 px-4 py-2 rounded-full text-[13.5px] font-semibold border transition-all flex items-center gap-2 ${{cls}}">
+        return `<button type="button" data-cat="${{esc(name)}}" class="cat-pill shrink-0 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-[13.5px] font-semibold border transition-all flex items-center gap-1.5 sm:gap-2 ${{cls}}">
           <span>${{esc(label)}}</span>
           <span class="px-1.5 py-0.5 rounded-full text-[11px] font-mono font-semibold leading-none ${{cntCls}}">${{count}}</span>
         </button>`;
@@ -1022,7 +1025,7 @@ def render_index_html(papers: list) -> str:
       bar.innerHTML =
         pillHtml('All', state.papers.length) +
         primary.map(d => pillHtml(d, counts[d] || 0)).join('') +
-        `<button id="toggleMoreDomainsBtn" type="button" class="shrink-0 px-4 py-2 rounded-full text-[13.5px] font-semibold border border-amber-600/35 bg-amber-500/10 text-amber-900 dark:text-amber-300 hover:bg-amber-500/20 transition-all">
+        `<button id="toggleMoreDomainsBtn" type="button" class="shrink-0 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-[13.5px] font-semibold border border-amber-600/35 bg-amber-500/10 text-amber-900 dark:text-amber-300 hover:bg-amber-500/20 transition-all">
           ${{state.moreDomainsOpen ? '− Fewer Domains' : '+ ' + extra.length + ' More Domains'}}
         </button>`;
 
@@ -1128,7 +1131,7 @@ def render_index_html(papers: list) -> str:
       const briefHref = '/brief/' + encodeURIComponent(p.slug) + '.html';
 
       return `<article class="bb-card group bg-[#fdfcf9] dark:bg-[#181715] rounded-2xl border border-[#e4ddd0] dark:border-stone-800/90 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-0.5 hover:border-[#0f5132]/45 dark:hover:border-emerald-400/40 hover:shadow-[0_14px_34px_-14px_rgba(23,22,20,0.14)]">
-        <a href="${{briefHref}}" class="relative block aspect-[16/7] w-full bg-stone-950 overflow-hidden">
+        <a href="${{briefHref}}" class="relative block aspect-[16/9] sm:aspect-[16/7] w-full bg-stone-950 overflow-hidden">
           <img src="${{esc(getCoverFor(p))}}" alt="${{esc(p.title)}}" loading="lazy" class="w-full h-full object-cover opacity-95 group-hover:scale-[1.03] transition-transform duration-500" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/10"></div>
           <div class="absolute top-3.5 left-4 right-4 flex items-center justify-between gap-2">
@@ -1580,6 +1583,59 @@ def render_index_html(papers: list) -> str:
 </html>"""
 
 
+def render_html_sitemap(papers):
+    """Render a clean static HTML archive of all published briefs for readers and search engines."""
+    esc = lambda s: html.escape(str(s or ""), quote=True)
+    rows = []
+    for p in papers:
+        rows.append(
+            f"""<li class="py-3 border-b border-[#e5dfd3] dark:border-stone-800 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+          <a href="/brief/{esc(p['slug'])}.html" class="font-editorial text-base sm:text-lg font-medium text-[#171614] dark:text-[#f5f2eb] hover:text-[#0f5132] dark:hover:text-emerald-400 transition-colors">{esc(p['title'])}</a>
+          <span class="shrink-0 text-xs font-mono text-stone-500 dark:text-stone-400">{esc(display_cat(p['category']))} · {esc(p['source'])} · {esc(p['date'])}</span>
+        </li>"""
+        )
+    list_html = "\n".join(rows)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Briefs Archive — CytoBrief</title>
+  <meta name="description" content="Complete index of all {len(papers)} peer-reviewed biology and biotech 60-second briefs on CytoBrief." />
+  <link rel="canonical" href="{SITE_URL}/sitemap.html" />
+  {GA4_SNIPPET}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  {TAILWIND_HEAD}
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="sticky top-0 z-30 bg-[#f7f4ee] dark:bg-[#111110] border-b border-[#e5dfd3] dark:border-stone-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="/" class="flex items-center gap-2.5 group">
+        <div class="w-8 h-8 rounded-lg bg-[#0f5132] flex items-center justify-center text-[#f7f4ee] font-bold text-sm">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <span class="font-editorial text-xl font-semibold tracking-tight text-[#171614] dark:text-[#f5f2eb] group-hover:text-[#0f5132]">CytoBrief</span>
+      </a>
+      <a href="/" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-stone-700 dark:text-stone-300 border border-[#e2dcd0] dark:border-stone-700 hover:border-[#0f5132] transition-colors">← Front Page</a>
+    </div>
+  </header>
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-8">
+    <h1 class="font-editorial text-3xl font-semibold text-[#171614] dark:text-[#f5f2eb]">Complete Briefs Archive</h1>
+    <p class="text-sm text-stone-600 dark:text-stone-400 mt-1.5">{len(papers)} peer-reviewed biology and biotech briefs, updated daily.</p>
+    <ul class="mt-6">{list_html}</ul>
+  </main>
+  <footer class="mt-12 border-t border-[#e5dfd3] dark:border-stone-800 py-6">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-xs text-stone-500 dark:text-stone-400">
+      <span>CytoBrief · Curated by Shivam Saini · Founder &amp; Editor</span>
+      <a href="/" class="hover:underline">Front Page</a>
+    </div>
+  </footer>
+</body>
+</html>"""
+
+
 def main():
     fetch_live_csv()
     existing_css = None
@@ -1611,6 +1667,10 @@ def main():
     index_html = render_index_html(papers)
     with open(os.path.join(OUT_SITE, "index.html"), "w", encoding="utf-8") as f:
         f.write(index_html)
+
+    html_sitemap = render_html_sitemap(papers)
+    with open(os.path.join(OUT_SITE, "sitemap.html"), "w", encoding="utf-8") as f:
+        f.write(html_sitemap)
 
     robots_txt = f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n"
     with open(os.path.join(OUT_SITE, "robots.txt"), "w", encoding="utf-8") as f:
