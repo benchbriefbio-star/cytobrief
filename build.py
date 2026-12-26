@@ -765,7 +765,7 @@ def render_index_html(papers: list) -> str:
           </p>
         </div>
 
-        <div id="beehiivEmbedContainer" class="relative w-full min-h-[170px] rounded-xl overflow-hidden [&_iframe]:!w-full [&_iframe]:!max-w-full bg-[#faf8f4] dark:bg-stone-900/50 border border-[#e5dfd3] dark:border-stone-800">
+        <div id="beehiivEmbedContainer" class="relative w-full min-h-[170px] rounded-xl overflow-hidden bg-[#faf8f4] dark:bg-stone-900/50 border border-[#e5dfd3] dark:border-stone-800">
           <div id="beehiivLoader" class="absolute inset-0 flex flex-col items-center justify-center gap-2 text-xs text-stone-500 dark:text-stone-400 pointer-events-none">
             <div class="w-5 h-5 rounded-full border-2 border-[#0f5132] border-t-transparent animate-spin"></div>
             <span>Loading subscribe form...</span>
@@ -1603,11 +1603,17 @@ def render_html_sitemap(papers):
   <title>All Briefs Archive — CytoBrief</title>
   <meta name="description" content="Complete index of all {len(papers)} peer-reviewed biology and biotech 60-second briefs on CytoBrief." />
   <link rel="canonical" href="{SITE_URL}/sitemap.html" />
-  {GA4_SNIPPET}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+    gtag('config', '{GA4_ID}');
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  {TAILWIND_HEAD}
+{style_head_block()}
 </head>
 <body class="min-h-screen flex flex-col">
   <header class="sticky top-0 z-30 bg-[#f7f4ee] dark:bg-[#111110] border-b border-[#e5dfd3] dark:border-stone-800">
